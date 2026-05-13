@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Elon Musk Spends His Money 🚀💸</title>
+    <style>
+        /* Futuristic, meme-inspired, ultra-modern CSS */
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto+Mono:wght@300;400&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto Mono', monospace;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0033 50%, #000428 100%);
+            color: #00ff88;
+            overflow-x: hidden;
+            cursor: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDJMMCAxMEwxMiAxOEwyNCAxMEwxMiAyWiIgZmlsbD0iIzAwZmY4OCIvPgo8L3N2Zz4K'), auto;
+        }
+
+        /* Animated starry background */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 2s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.3; transform: scale(1); }
+            100% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: rgba(0, 255, 136, 0.1);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid #00ff88;
+            position: relative;
+        }
+
+        h1 {
+            font-family: 'Orbitron', monospace;
+            font-size: clamp(2rem, 8vw, 5rem);
+            font-weight: 900;
+            background: linear-gradient(45deg, #00ff88, #ff00ff, #00bfff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 20px #00ff88;
+            animation: glow 2s ease-in-out infinite alternate;
+            margin-bottom: 0.5rem;
+        }
+
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 10px #00ff88); }
+            to { filter: drop-shadow(0 0 30px #00ff88); }
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        /* Money counter */
+        .money-counter {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 1rem 1.5rem;
+            border: 2px solid #ffaa00;
+            border-radius: 10px;
+            font-family: 'Orbitron', monospace;
+            font-size: 1.5rem;
+            font-weight: 700;
+            box-shadow: 0 0 20px rgba(255, 170, 0, 0.5);
+            z-index: 1000;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Spending sections */
+        .spending-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 4rem auto;
+            padding: 0 1rem;
+        }
+
+        .spending-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid #00ff88;
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .spending-item:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: #ff00ff;
+            box-shadow: 0 20px 40px rgba(0, 255, 136, 0.3);
+        }
+
+        .spending-item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(0, 255, 136, 0.1), transparent);
+            transform: rotate(45deg);
+            transition: all 0.5s;
+            opacity: 0;
+        }
+
+        .spending-item:hover::before {
+            animation: shine 0.5s forwards;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); opacity: 0; }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); opacity: 0; }
+        }
+
+        .amount {
+            font-family: 'Orbitron', monospace;
+            font-size: 3rem;
+            font-weight: 900;
+            color: #ffaa00;
+            margin: 1rem 0;
+            text-shadow: 0 0 10px #ffaa00;
+        }
+
+        .desc {
+            font-size: 1.1rem;
+            line-height: 1.5;
+            margin-bottom: 1rem;
+        }
+
+        .meme-gif {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-top: 1rem;
+            border: 2px solid #333;
+        }
+
+        /* Tesla coil animation */
+        .tesla-coil {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 100px;
+            height: 150px;
+            background: linear-gradient(to top, #00ff88, transparent);
+            border-radius: 50px 50px 10px 10px;
+            animation: tesla 1s infinite;
+            z-index: 999;
+        }
+
+        @keyframes tesla {
+            0%, 100% { height: 150px; opacity: 0.8; }
+            50% { height: 200px; opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .money-counter {
+                top: 10px;
+                right: 10px;
+                font-size: 1.2rem;
+                padding: 0.8rem 1rem;
+            }
+            .spending-grid {
+                grid-template-columns: 1fr;
+                margin: 2rem auto;
+            }
+        }
+
+        /* Scroll indicator */
+        .scroll-hint {
+            position: fixed;
+            bottom: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #00ff88;
+            font-size: 1rem;
+            animation: bounce 2s infinite;
+            z-index: 100;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Starry background -->
+    <div class="stars" id="stars"></div>
+
+    <!-- Money counter -->
+    <div class="money-counter" id="moneyCounter">$<span id="moneyAmount">420.69</span>B</div>
+
+    <!-- Tesla coil animation -->
+    <div class="tesla-coil"></div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">↓ Scroll for Elon's wild spending ↓</div>
+
+    <header>
+        <h1>How Elon Musk Spends His Money 🚀💸</h1>
+        <p class="subtitle">For fun purposes only. Not financial advice. To the moon! 🌕</p>
+    </header>
+
+    <div class="spending-grid">
+        <div class="spending-item">
+            <div class="amount">$44 Billion</div>
+            <div class="desc">Buys Twitter, renames it X, adds Grok AI, and turns it into the everything app. Now it's a dating site too? 💔🐦</div>
+            <img src="https://media.giphy.com/media/3o7aDgf134IKgDBB9K/giphy.gif" alt="Elon Twitter meme" class="meme-gif">
+        </div>
+
+        <div class="spending-item">
+            <div class="amount">$1.2 Trillion+</div>
+            <div class="desc">SpaceX rockets to Mars. Starship explodes 69 times, but who's counting? Multiplanetary species loading... 1%</div>
+            <img src="https://media.giphy.com/media/l0HlBO7eyXNAcmYvu/giphy.gif" alt="Starship explosion" class="meme-gif">
+        </div>
+
+        <div class="spending-item">
+            <div class="amount">$100 Billion</div>
+            <div class="desc">Tesla Cybertrucks. Stainless steel tanks that rust, break windows, and drive themselves into ditches. Peak angular.</div>
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXRmN3Z3czV3b3h5b3Z3b3Z3b3Z3b3Z3b3Z3b3Z3b3Z3b3Z3b3Z3b/giphy.gif" alt="Cybertruck" class="meme-gif" onerror="this.src='https://media.giphy.com/media/26ufnwz3wDUli7GU0/giphy.gif'">
+        </div>
+
+        <div class="spending-item">
+            <div class="amount">$69 Million</div>
+            <div class="desc">Flamethrowers from The Boring Company. "Not a flamethrower" says the fine print. Perfect for toasting marshmallows on Mars.</div>
+            <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8U/giphy.gif" alt="Flamethrower" class="meme-gif">
+        </div>
+
+        <div class="spending-item">
+            <div class="amount">$420,690</div>
+            <div class="desc">Memes. Dogecoin pumps. Tweets that move markets. "Lmao" is the most efficient investment strategy.</div>
+            <img src="https://media.giphy.com/media/144RIuTOgw0H5w/giphy.gif" alt="Doge" class="meme-gif">
+        </div>
+
+        <div class="spending-item">
+            <div class="amount">$∞</div>
+            <div class="desc">Neuralink brain chips. Because typing is for peasants. Monkey plays Pong with mind. Next: Elon vs. Zuckerberg in VR?</div>
+            <img src="https://media.giphy.com/media/jgbh2upDP0f82/giphy.gif" alt="Neuralink" class="meme-gif">
+        </div>
+
+        <div class="spending-item">
+            <div class="amount">$250 Billion</div>
+            <div class="desc">xAI to understand the universe. Grok built in 69 days. "Maximum truth-seeking AI" (that roasts you).</div>
+            <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" alt="AI meme" class="meme-gif">
+        </div>
+
+        <div class="spending-item">
+            <div class="amount">$12 Babies</div>
+            <div class="desc">Grimes + Shivon Zilis = meme lord dynasty. Names: X Æ A-12, Techno Mechanicus, etc. Population collapse solved? 👶🚀</div>
+            <img src="https://media.giphy.com/media/5e344f7e0f2f2f4b4c/giphy.gif" alt="Baby Elon" class="meme-gif" onerror="this.src='https://media.giphy.com/media/3o7aDgf134IKgDBB9K/giphy.gif'">
+        </div>
+    </div>
+
+    <script>
+        // Generate random stars
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            for (let i = 0; i < 100; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.width = star.style.height = (Math.random() * 3 + 1) + 'px';
+                star.style.animationDelay = Math.random() * 2 + 's';
+                starsContainer.appendChild(star);
+            }
+        }
+
+        // Animate money counter
+        function animateMoney() {
+            const moneyAmount = document.getElementById('moneyAmount');
+            let current = 420.69;
+            const target = 69420.69;
+            const increment = target / 100;
+            const timer = setInterval(() => {
+                current += increment;
+                moneyAmount.textContent = current.toFixed(2);
+                if (current >= target) {
+                    clearInterval(timer);
+                    moneyAmount.textContent = '∞';
+                }
+            }, 50);
+        }
+
+        // Intersection Observer for hover effects on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'none';
+                    entry.target.offsetHeight; // Trigger reflow
+                    entry.target.style.animation = 'glow 2s ease-in-out infinite alternate';
+                }
+            });
+        });
+
+        document.querySelectorAll('.spending-item').forEach(item => {
+            observer.observe(item);
+        });
+
+        // Init
+        createStars();
+        animateMoney();
+
+        // Hide scroll hint after 5s
+        setTimeout(() => {
+            document.querySelector('.scroll-hint').style.opacity = '0';
+        }, 5000);
+    </script>
+</body>
+</html>
